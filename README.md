@@ -76,18 +76,18 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 09 August 2024 - To: 30 October 2026
+From: 09 August 2024 - To: 21 December 2026
 
-Total Time: 1,461 hrs 18 mins
+Total Time: 1,462 hrs 53 mins
 
-Siyuan                 690 hrs 48 mins       >>>>>>>>>>>>-------------   46.59 %
-Java                   199 hrs 8 mins        >>>----------------------   13.43 %
-Markdown               149 hrs 37 mins       >>>----------------------   10.09 %
-Kotlin                 115 hrs 27 mins       >>-----------------------   07.79 %
+Siyuan                 690 hrs 48 mins       >>>>>>>>>>>>-------------   46.54 %
+Java                   199 hrs 8 mins        >>>----------------------   13.41 %
+Markdown               149 hrs 37 mins       >>>----------------------   10.08 %
+Kotlin                 115 hrs 27 mins       >>-----------------------   07.78 %
 Python                 63 hrs 4 mins         >------------------------   04.25 %
 XML                    56 hrs 15 mins        >------------------------   03.79 %
 C++                    29 hrs 13 mins        -------------------------   01.97 %
-Other                  21 hrs 29 mins        -------------------------   01.45 %
+Other                  21 hrs 34 mins        -------------------------   01.45 %
 ```
 
 <!--END_SECTION:waka-->
